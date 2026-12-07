@@ -19,6 +19,7 @@ const WINDOW_MS = 24 * 60 * 60 * 1000;
  * GET /api/live/epg?url=<xmltv>&channel=<tvgId>&force=1
  * 解析结果（按频道索引、24h 时间窗裁剪）整体缓存 6 小时；单频道按需查询。
  */
+export const runtime = 'edge';
 export async function GET(req: Request) {
   const guarded = guardRequest(req);
   if (guarded) return guarded;

@@ -4,6 +4,7 @@ import { ProxyAgent, fetch as undiciFetch } from 'undici';
 
 export const runtime = 'nodejs';
 
+export const runtime = 'edge';
 export async function GET(req: Request) {
     const guarded = guardRequest(req);
     if (guarded) return guarded;

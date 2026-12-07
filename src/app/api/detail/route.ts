@@ -25,6 +25,7 @@ function parseSource(raw: string | null): SourceConfig | null {
  * 视频详情：优先走列表接口 ?ac=videolist&ids=，
  * 拿不到播放地址时（部分源需要爬详情页）降级到 detail 页 HTML 提取。
  */
+export const runtime = 'edge';
 export async function GET(req: Request) {
   const guarded = guardRequest(req);
   if (guarded) return guarded;

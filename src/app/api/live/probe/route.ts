@@ -487,6 +487,7 @@ function cacheSet(url: string, outcome: ProbeOutcome): void {
   });
 }
 
+export const runtime = 'edge';
 export async function POST(req: Request) {
   const guarded = guardRequest(req);
   if (guarded) return guarded;

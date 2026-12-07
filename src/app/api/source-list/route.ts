@@ -16,6 +16,7 @@ export const runtime = 'nodejs';
  * 点播源与直播源的地址放行策略不同（点播一律拒绝内网，直播可用 LIVE_ALLOW_PRIVATE 放行），
  * 因此两类分别校验，不能共用一把尺子；被校验拦下的条目同样计入统计，便于前端说明导入结果。
  */
+export const runtime = 'edge';
 export async function GET(req: Request) {
   const guarded = guardRequest(req);
   if (guarded) return guarded;

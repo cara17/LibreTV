@@ -56,6 +56,7 @@ function normalizePayload(raw: unknown): { name?: string; sources: VodOut[]; liv
 }
 
 /** 把当前源列表发布到第三方粘贴板，返回可直接填入订阅框的 URL */
+export const runtime = 'edge';
 export async function POST(req: Request) {
   const guarded = guardRequest(req);
   if (guarded) return guarded;

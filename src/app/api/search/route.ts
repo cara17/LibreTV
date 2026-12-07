@@ -188,6 +188,7 @@ function aggregateOutcomes(outcomes: SourceSearchOutcome[], wd: string, filterAd
  * - `?stream=1` 以 NDJSON 逐源推送（完成一个推一条，健康源的结果不再等坏源超时），
  *   最终推送聚合后的 done 事件并写入短缓存。
  */
+export const runtime = 'edge';
 export async function POST(req: Request) {
   const guarded = guardRequest(req);
   if (guarded) return guarded;

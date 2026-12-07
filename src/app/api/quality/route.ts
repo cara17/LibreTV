@@ -67,6 +67,7 @@ async function runWithConcurrency(
  * - 默认返回完整 JSON；
  * - `?stream=1` 以 NDJSON 逐条推送——展开来源面板时先到的先亮，不必等最慢的源。
  */
+export const runtime = 'edge';
 export async function POST(req: Request) {
   const guarded = guardRequest(req);
   if (guarded) return guarded;

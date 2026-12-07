@@ -47,6 +47,7 @@ function toM3uText(playlist: LivePlaylistResponse): string {
  * - 服务端缓存 10 分钟，force=1 跳过缓存强制刷新；
  * - format=m3u 返回解析后的标准 M3U 文本（订阅导出）。
  */
+export const runtime = 'edge';
 export async function GET(req: Request) {
   const guarded = guardRequest(req);
   if (guarded) return guarded;

@@ -3,6 +3,7 @@ import { SESSION_COOKIE, checkRateLimit, sessionFromCookieHeader, signSession, c
 
 export const runtime = 'nodejs';
 
+export const runtime = 'edge';
 export async function POST(req: Request) {
   if (!isPasswordConfigured()) {
     return NextResponse.json(
@@ -52,12 +53,14 @@ export async function POST(req: Request) {
 }
 
 /** GET：查询当前会话状态 */
+export const runtime = 'edge';
 export async function GET(req: Request) {
   const verified = sessionFromCookieHeader(req.headers.get('cookie'));
   return NextResponse.json({ success: true, verified });
 }
 
 /** DELETE：登出 */
+export const runtime = 'edge';
 export async function DELETE() {
   const res = NextResponse.json({ success: true });
   res.cookies.set(SESSION_COOKIE, '', { httpOnly: true, maxAge: 0, path: '/' });
