@@ -3,7 +3,7 @@ import { guardRequest, jsonError } from '@/lib/api-guard';
 import { fetchUpstreamWithMeta } from '@/lib/fetch-utils';
 import { withHostLimit } from '@/lib/host-gate';
 
-export const runtime = 'nodejs';
+
 export const dynamic = 'force-dynamic';
 
 /**

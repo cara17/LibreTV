@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { guardRequest } from '@/lib/api-guard';
 import { fetchDoubanRecommend } from '@/lib/douban';
 
-export const runtime = 'nodejs';
+
 
 /** 豆瓣推荐：支持基础分类与高级多维度筛选（类型/地区/年代/排序） */
 export const runtime = 'edge';

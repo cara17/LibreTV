@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { guardRequest } from '@/lib/api-guard';
 import { ProxyAgent, fetch as undiciFetch } from 'undici';
 
-export const runtime = 'nodejs';
+
 
 export const runtime = 'edge';
 export async function GET(req: Request) {
